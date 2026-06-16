@@ -1,0 +1,24 @@
+
+/*------------------    Media Query ------------------ */
+
+@media (max-width:850px) 
+{
+
+
+    .nav2 , .nav3-button{
+        display: none;
+
+    }
+    .ham , .hamburger{
+        display: block;
+    }
+    
+}
+@media (min-width:850px) and (max-width:1255px)
+{
+    .nav2{
+        font-size: 15px;
+        width: max-content;
+        padding: 12px;
+    }
+}
